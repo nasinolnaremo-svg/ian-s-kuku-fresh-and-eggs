@@ -371,7 +371,7 @@
     <div class="container">
         <h1>🥚 Free Range Eggs & Native Kienyeji Chicken</h1>
         <p>Fresh from our farm to your kitchen — no hormones, no shortcuts</p>
-        <div class="badge">✨ Same day delivery (Nairobi) ✨</div>
+        <div class="badge">✨ Same day delivery (Nationwide) ✨</div>
     </div>
 </section>
 
@@ -421,7 +421,7 @@
             4️⃣ Amount = <span id="dynamicAmountHint">Total order value</span><br>
             5️⃣ Enter PIN & complete payment.
         </p>
-        <p style="background: #ffa50020; border-radius: 20px; padding: 6px; margin-top: 10px; font-size: 0.8rem;">📞 Helpline: <strong>0102259679</strong> (call/WhatsApp after payment)</p>
+        <p style="background: #ffa50020; border-radius: 20px; padding: 6px; margin-top: 10px; font-size: 0.8rem;">📞 Helpline: <strong>0102259679</strong> (call after payment)</p>
     </div>
 
     <div style="margin-top: 10px;">
@@ -440,14 +440,14 @@
     <h3 style="color:#e67e22;">💳 PAYMENT: PAYBILL 300067</h3>
     <p><strong>M-Pesa Paybill Number:</strong> <span style="background:#f0e0c0; padding:4px 12px; border-radius: 40px;">300067</span></p>
     <p><strong>Account Number:</strong> <span style="background:#f0e0c0; padding:4px 12px; border-radius: 40px;">701417040</span></p>
-    <p><strong>Helpline / Support:</strong> 📞 0102259679 (Call or WhatsApp)</p>
+    <p><strong>Helpline / Support:</strong> 📞 0102259679 (Call)</p>
     <p>🚚 FREE DELIVERY to all 47 counties. Nairobi same day (order before 12pm).</p>
     <p>✅ After M-Pesa payment, fill the order form with your details & we'll deliver within 24hrs.</p>
     <button onclick="closeInfoPopup()" style="background:#e67e22; border:none; padding:10px 20px; border-radius:40px; margin-top: 15px; width:100%;">Got it, Continue Shopping</button>
 </div>
 
 <footer>
-    <p>🐓 KukuFresh – Pure Kienyeji chicken & farm eggs</p>
+    <p>🐓 KukuFresh – Pure Kienyeji and broiler chicken & farm eggs</p>
     <p>📞 Helpline: 0102259679 | 💳 Paybill: 300067 (A/C 701417040)</p>
     <p>📍 Nairobi, Kiambu & nationwide delivery | Freshness guaranteed</p>
     <p>© 2026 KukuFresh — Lipa kwa M-Pesa Paybill 300067 Account 701417040</p>
@@ -456,8 +456,8 @@
 <script>
     // PRODUCT DATABASE
     const products = [
-        { id: 1, name: "Fresh Free-Range Eggs (tray)", swahili: "Mayai 30", price: 480, category: "eggs", unit: "tray (30 eggs)", image: "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=400", description: "Rich yolk, free roaming hens" },
-        { id: 2, name: "Half Tray Eggs (15pcs)", swahili: "Mayai 15", price: 260, category: "eggs", unit: "15 eggs", image: "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=400", description: "Perfect for small families" },
+        { id: 1, name: "Fresh Free-Range Eggs (tray)", swahili: "Mayai 20", price: 400, category: "eggs", unit: "tray (30 eggs)", image: "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=400", description: "Rich yolk, free roaming hens" },
+        { id: 2, name: "Half Tray Eggs (15pcs)", swahili: "Mayai 15", price: 350, category: "eggs", unit: "15 eggs", image: "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=400", description: "Perfect for small families" },
         { id: 3, name: "Native Kienyeji Chicken (whole)", swahili: "Kuku Kienyeji", price: 1350, category: "chicken", unit: "1 whole (1.2-1.5kg)", image: "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=400", description: "Free range, tasty & organic" },
         { id: 4, name: "Broiler Chicken (fresh)", swahili: "Kuku Nyama", price: 1100, category: "chicken", unit: "1 whole ~1.5kg", image: "https://images.unsplash.com/photo-1587593810162-a6b2a9a2f3e9?w=400", description: "Juicy & tender" },
         { id: 5, name: "Egg Value Pack (60 eggs)", swahili: "Mayai 60 (gross)", price: 920, category: "pack", unit: "60 pcs", image: "https://images.unsplash.com/photo-1521587765099-8835e6c8be4b?w=400", description: "Best for hotels & events" },
@@ -588,7 +588,7 @@
 
         const total = cart.reduce((s,i) => s + (i.price * i.quantity), 0);
         const orderDetails = cart.map(i => `${i.name} x${i.quantity} = KSh ${(i.price*i.quantity).toLocaleString()}`).join('\n');
-        const message = `🐔 KUKUFRESH ORDER (PAYBILL 300067) 🐔\n\nCustomer: ${name}\n📞 ${phone}\n📍 ${address}\n\n${orderDetails}\n────────────────\nTOTAL: KSh ${total.toLocaleString()}\n\n💳 PAYMENT INSTRUCTIONS:\n1. M-Pesa ➔ Lipa na M-Pesa ➔ Paybill\n2. Business No: 300067\n3. Account No: 701417040\n4. Amount: KSh ${total}\n5. Complete payment.\n\n📞 After payment, call/WhatsApp 0102259679 with M-Pesa code.\n🚚 FREE delivery within 24hrs (Nairobi same day).\n\nThank you for choosing KukuFresh!`;
+        const message = `🐔 KUKUFRESH ORDER (PAYBILL 300067) 🐔\n\nCustomer: ${name}\n📞 ${phone}\n📍 ${address}\n\n${orderDetails}\n────────────────\nTOTAL: KSh ${total.toLocaleString()}\n\n💳 PAYMENT INSTRUCTIONS:\n1. M-Pesa ➔ Lipa na M-Pesa ➔ Paybill\n2. Business No: 300067\n3. Account No: 701417040\n4. Amount: KSh ${total}\n5. Complete payment.\n\n📞 After payment, call 0102259679/WhatsApp 0701417040 with M-Pesa code.\n🚚 FREE delivery within 24hrs (Nairobi same day).\n\nThank you for choosing KukuFresh!`;
         
         alert(message);
         
